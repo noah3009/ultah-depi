@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun, Sayang!</title>
+    <meta name="description" content="Halaman ucapan ulang tahun romantis dengan slideshow, video, game, dan kejutan spesial.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="script.js" defer></script>
+    </head>
+<body>
+    <div class="container">
+        <div id="music-overlay" class="music-overlay">
+            <button id="play-music-btn" aria-label="Putar musik latar">
+                <p>Sentuh untuk mulai ✨</p>
+                <span>🎵</span>
+            </button>
+        </div>
+
+        <canvas id="confetti-canvas"></canvas>
+
+        <header class="card">
+            <h1 class="main-title">Happy Birthday, My Love! 💕</h1>
+            <p class="subtitle">gak kerasa tahun ini tiba tiba kamu udah ulang tahun.</p>
+        </header>
+
+        <section class="message-section card">
+            <p>
+                Selamat ulang tahun sayangku cintaku yang paling cantik.
+            </p>
+            <p>
+                semoga semua doa kamu jadi kenyataan, si cimy gk galak lagi, sehat selalu, dan makin sayang sama aku setiap hari nya
+            </p>
+            <p>
+                "For as long as the sun sets and the moon rises, it is you that i want in all of my tomorrows."
+            </p>
+            <button id="celebrate-btn" class="main-btn" aria-label="Rayakan dengan confetti">Tap Here 🎉</button>
+        </section>
+
+        <section class="slideshow-container card">
+            <h2>Momen-Momen Kita</h2>
+            <div class="slideshow">
+                <div id="slideshow-inner" class="slideshow-inner">
+                    </div>
+                <button class="prev" aria-label="Foto sebelumnya">&lt;</button>
+                <button class="next" aria-label="Foto selanjutnya">&gt;</button>
+                <div id="dot-indicators" class="dot-indicators"></div>
+            </div>
+            <div class="slideshow-caption" id="slideshow-caption"></div>
+        </section>
+
+        <section class="video-container card">
+            <h2>Our Love Journey ❤️</h2>
+            <p>Yuk kita throwback dulu dari awal</p>
+            <div class="video-wrapper">
+                <video id="journey-video" src="journey.mp4" playsinline controls controlslist="nodownload"></video>
+                <button id="play-video-btn" class="main-btn" aria-label="Putar video perjalanan cinta">Play Our Journey 🎬</button>
+            </div>
+        </section>
+
+        <section class="quiz-container card">
+            <h2>Love Quiz ❤️‍🔥</h2>
+            <p>Aku mau tes kamu inget apa </p>
+            <div id="quiz-area">
+                </div>
+            <button id="submit-quiz-btn" class="main-btn" style="display: none;">Lihat Hasil</button>
+            <div id="quiz-result" class="quiz-result"></div>
+        </section>
+
+        <section class="surprise-section card">
+            <button id="surprise-btn" class="main-btn" aria-label="Tombol kejutan">Bonus 💖</button>
+        </section>
+
+        <audio id="background-music" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+
+        <div id="surprise-modal" class="modal-overlay">
+            <div class="modal-content">
+                <button id="close-modal-btn" class="close-btn" aria-label="Tutup kejutan">&times;</button>
+                <div class="modal-message">
+                    <h3>🎁 Selamat Ulang Tahun, Sayang! 🎁</h3>
+                    <p>
+                        aku bener bener sayang sama kamu, kamu mau nemenin aku dalam keadaan senang atau susah. makasih sayangku
+                    </p>
+                    <button id="download-photo-btn" class="main-btn">Download Foto 📸</button>
+                </div>
+                <div id="floating-elements"></div>
+                <div class="share-options">
+                    <p>Bagikan momen ini:</p>
+                    <button id="copy-link-btn" aria-label="Salin tautan ke clipboard">
+                        🔗 Salin Tautan
+                    </button>
+                    <span id="copy-status"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
